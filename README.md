@@ -1,67 +1,95 @@
 <p align="center">
-  <img src="assets/athene-link.png" alt="Pequén y sol, logotipo de Athene Link" width="92">
+  <img src="assets/athene-link.png" width="104" alt="Pequén y sol, logotipo de Athene Link">
 </p>
 
 <h1 align="center">Athene Link</h1>
 
-<p align="center"><strong>Un teclado. Todo tu espacio.</strong></p>
-<p align="center">Mueve el puntero al borde de una pantalla y sigue trabajando en el otro equipo con el mismo teclado y mouse.</p>
+<p align="center"><strong>Un teclado y un mouse para todos tus equipos</strong></p>
+
 <p align="center">
-  <strong>Alfa pública</strong> · Windows 11 y Ubuntu 24.04
-  <br>
-  <a href="https://github.com/Athene-Insight/athene-link-releases/releases"><strong>Descargar Athene Link</strong></a>
-  · <a href="#primeros-pasos">Primeros pasos</a>
-  · <a href="#comentarios-y-problemas">Enviar comentarios</a>
+  Controla tus computadores Windows y Ubuntu desde el mismo escritorio.<br>
+  Mueve el puntero al borde de una pantalla para seguir trabajando en la siguiente.
 </p>
 
 <p align="center">
-  <a href="assets/mapa-pantallas.png"><img src="assets/mapa-pantallas.png" width="820" alt="Mapa de Athene Link con cinco pantallas de Ubuntu y Windows alineadas y conectadas por hilos"></a>
-  <br>
-  <em>Organiza las pantallas como están en tu escritorio y une los bordes por los que quieras cruzar.</em>
+  <a href="#descarga-e-instala"><img src="https://img.shields.io/badge/Descargar-Athene%20Link-D99A32?style=for-the-badge&labelColor=241C17" alt="Descargar Athene Link"></a>
+  <a href="https://github.com/Athene-Insight/athene-link-releases/releases"><img src="https://img.shields.io/badge/Releases-Ver%20versiones-31576B?style=for-the-badge&labelColor=17191B" alt="Ver todas las versiones"></a>
 </p>
 
-## Qué puedes hacer
+<p align="center">
+  <a href="#primeros-pasos">Primeros pasos</a> ·
+  <a href="#opciones-y-capturas">Opciones y capturas</a> ·
+  <a href="#actualizar-athene-link">Actualizar</a> ·
+  <a href="#ayuda-y-comentarios">Ayuda</a>
+</p>
 
-- **Compartir teclado y mouse** entre hasta cinco equipos, incluido el principal.
-- **Organizar tus monitores** por separado y crear pasos entre bordes libres, incluso entre pantallas que no se tocan.
-- **Compartir texto copiado** con los equipos que autorices y guardar distintos mapas con perfiles como Casa y Oficina.
+<p align="center">
+  <a href="assets/mapa-pantallas.png"><img src="assets/mapa-pantallas.png" width="920" alt="Mi espacio muestra un mapa con monitores de Windows y Ubuntu y un hilo que conecta dos pantallas separadas"></a><br>
+  <sub>Coloca tus monitores como están en tu escritorio y elige por dónde pasa el puntero.</sub>
+</p>
 
-Los equipos se vinculan con un código y se comunican directamente en la red local. Puedes usarlos sin crear una cuenta.
+## Descarga e instala
 
-## Descargar la alfa
+Abre la publicación más reciente en **Releases** y busca el instalador de tu sistema en **Assets**. Athene Link está en beta. Cada publicación incluye sus novedades y los límites conocidos. [Ver descargas y notas de versión](https://github.com/Athene-Insight/athene-link-releases/releases)
 
-Abre **Releases** y busca estos archivos en la publicación más reciente. [Ver publicaciones](https://github.com/Athene-Insight/athene-link-releases/releases)
+| Sistema | Descarga e instalación |
+| --- | --- |
+| **Windows 11 x64** | Descarga el archivo que termina en `-windows-x64-setup.exe` y abre el asistente. El instalador todavía carece de firma de editor. |
+| **Ubuntu 24.04 amd64** | Descarga el archivo que termina en `_amd64.deb` y ábrelo con el gestor de aplicaciones. Para compartir el teclado y mouse, inicia sesión en **Ubuntu en Xorg**. |
 
-| Sistema | Archivo | Instalación |
-| --- | --- | --- |
-| Windows 11 x64 | Instalador que termina en `-windows-x64-setup.exe` | Ejecuta el asistente para instalar en tu cuenta de Windows. |
-| Ubuntu 24.04 amd64 | Paquete que termina en `_amd64.deb` | Ábrelo con el gestor de aplicaciones o instálalo con `sudo apt install ./nombre-del-paquete.deb`. Inicia sesión en **Ubuntu en Xorg**. |
-
-Cada publicación incluye `SHA256SUMS.txt` para comprobar la integridad de las descargas. El instalador de Windows aún carece de firma de editor.
-
-> **Estado alfa.** La aplicación sigue en pruebas. El soporte de Wayland como equipo principal y el soporte de macOS están pendientes. Bluetooth y el modo receptor en Hyprland son experimentales.
+Cada publicación incluye `SHA256SUMS.txt` para quienes quieran comprobar la integridad de los instaladores.
 
 ## Primeros pasos
 
-1. Instala la misma versión en los equipos que quieras conectar y ponlos en la misma red local.
-2. En el equipo que tiene el teclado y el mouse, elige **Compartir este teclado y mouse** y pulsa **Añadir equipo**.
-3. En el otro equipo, elige **Usar el teclado de otro equipo** y pulsa **Vincular con el principal**. Confirma que el código coincida en ambas pantallas.
-4. Abre el espacio, ajusta la posición de los monitores en **Organizar** y pulsa **Listo**. Encontrarás más detalles en **Ayuda** dentro de la aplicación.
+1. **Instala la misma versión** en los computadores y conéctalos a la misma red local.
+2. **Elige el principal.** En el computador con el teclado y mouse que quieres usar, abre **Mi espacio**, elige compartirlos y pulsa **Añadir equipo**.
+3. **Vincula el otro computador.** Pulsa **Usar el teclado de…** cuando aparezca el nombre del principal y confirma que el código coincide en ambas pantallas. Puedes guardar el equipo para próximas sesiones.
+4. **Ordena tus pantallas.** En el principal, abre **Organizar**, coloca los monitores y pulsa **Terminar de organizar**. Lleva el puntero hasta un borde conectado para pasar al otro equipo.
 
-| Mi espacio en modo oscuro | Ayuda integrada |
+En Windows y Ubuntu X11, **Ctrl + Alt + Mayús + Espacio** pausa el control compartido. Abre **Ayuda** dentro de la aplicación para consultar el manual sin conexión a internet.
+
+## Qué puedes hacer
+
+- **Cruzar entre pantallas de hasta cinco equipos.** Los bordes cercanos se unen al soltar el monitor. Si dos pantallas están separadas, puedes crear un hilo entre sus bordes libres.
+- **Copiar y pegar texto o imágenes entre computadores.** Puedes elegir qué equipos comparten texto y activar un historial temporal. Para transferir un archivo, envía una solicitud y deja que el destinatario elija dónde guardarlo.
+- **Ver una pantalla remota en una ventana.** Comparte el monitor que elijas. Si el compañero lo autoriza, el equipo principal también puede controlarlo desde esa vista.
+- **Recibir el audio de un compañero.** Escúchalo en el equipo principal y ajusta el volumen de cada compañero por separado.
+
+Los equipos se conectan directamente y el tráfico va cifrado. La vinculación se confirma con un código y puedes empezar sin crear una cuenta.
+
+## Opciones y capturas
+
+| Opción | Qué puedes configurar |
+| --- | --- |
+| **Apariencia y accesibilidad** | Tema claro u oscuro, fondos inspirados en paisajes chilenos, color de acento, tamaño del texto, vista compacta y reducción de movimiento. |
+| **Efectos de borde** | Diez animaciones, entre ellas Aurora, Portal y Destellos, con ocho paletas. Puedes ver el efecto junto al cursor o a lo largo del borde. |
+| **Equipos y perfiles** | Guarda los equipos y el mapa de pantallas para Casa u Oficina. Busca, ordena y marca favoritos en la lista de equipos vinculados. |
+| **Inicio y bandeja** | Conecta automáticamente los equipos guardados. En Windows puedes dejar Athene Link junto al reloj al cerrar la ventana. |
+
+| Mi espacio en tema oscuro | Efecto Aurora |
 | :---: | :---: |
-| <a href="assets/espacio-oscuro.png"><img src="assets/espacio-oscuro.png" width="440" alt="Mi espacio con dos equipos y el tema oscuro con fondo nocturno"></a> | <a href="assets/ayuda.png"><img src="assets/ayuda.png" width="440" alt="Manual integrado de Athene Link abierto en Conectar tus equipos"></a> |
+| <a href="assets/espacio-oscuro.png"><img src="assets/espacio-oscuro.png" width="440" alt="Mi espacio en tema oscuro con un fondo de paisaje"></a> | <a href="assets/efecto-aurora.png"><img src="assets/efecto-aurora.png" width="440" alt="Preferencias de Aurora con selector de colores, tamaño y vista previa"></a> |
 
-*Capturas de la interfaz de alpha.45 con equipos de ejemplo.*
+| Ajustes con buscador | Ayuda integrada |
+| :---: | :---: |
+| <a href="assets/ajustes.png"><img src="assets/ajustes.png" width="440" alt="Ajustes de Athene Link con buscador y barra lateral"></a> | <a href="assets/ayuda.png"><img src="assets/ayuda.png" width="440" alt="Ayuda integrada con la guía para conectar equipos"></a> |
+
+| Equipos cercanos | Equipos vinculados |
+| :---: | :---: |
+| <a href="assets/equipos-cercanos.png"><img src="assets/equipos-cercanos.png" width="440" alt="Athene Link encuentra un principal en la red y ofrece usar su teclado"></a> | <a href="assets/equipos-vinculados.png"><img src="assets/equipos-vinculados.png" width="440" alt="Lista de equipos vinculados con filtros y favoritos en Ajustes"></a> |
+
+*Las capturas son de la beta y muestran equipos de ejemplo. Pulsa cualquiera para verla a tamaño completo.*
 
 ## Actualizar Athene Link
 
-Desde **alpha.45**, abre **Ajustes → Actualizaciones → Buscar actualizaciones**. Mantén activada la opción **Incluir versiones alfa y de prueba** para recibir las entregas preliminares. La aplicación verifica la descarga y te pide confirmar antes de abrir el instalador.
+Abre **Ajustes → Actualizaciones**, habilita la opción para incluir versiones de prueba y pulsa **Buscar actualizaciones**. La aplicación verifica la descarga antes de pedirte que abras el instalador.
 
-Si tienes **alpha.44 o anterior**, instala primero una versión de este repositorio sobre la instalación existente para adoptar el nuevo canal.
+Si tu instalación anterior todavía no recibe la beta, descarga el instalador desde **Releases** y ejecútalo sobre tu instalación. Se conservan tus equipos vinculados, el mapa y las preferencias. [Ver todas las publicaciones](https://github.com/Athene-Insight/athene-link-releases/releases)
 
-## Comentarios y problemas
+## Ayuda y comentarios
 
-Si tienes un problema, indica la versión de Athene Link, tu sistema operativo y los pasos para reproducirlo. Si usas Ubuntu, incluye el tipo de sesión gráfica. Comparte capturas sin datos personales, direcciones de red o códigos de vinculación. [Abrir un reporte en GitHub](https://github.com/Athene-Insight/athene-link-releases/issues/new)
+Windows y Ubuntu X11 pueden actuar como equipo principal o compañero. El receptor en Hyprland y Bluetooth entre computadores siguen en pruebas. El modo principal en Wayland y macOS están en desarrollo.
+
+Si encuentras un problema, indica la versión de Athene Link, el sistema operativo y los pasos para reproducirlo. En Ubuntu, incluye el tipo de sesión gráfica. Si adjuntas una captura, oculta los datos personales y los códigos de vinculación. [Reportar un problema](https://github.com/Athene-Insight/athene-link-releases/issues/new)
 
 Athene Link es un producto de [Athene Insight SpA](https://atheneinsight.cl/).
