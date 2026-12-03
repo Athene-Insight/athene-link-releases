@@ -30,7 +30,7 @@
 
 ## Descarga e instala
 
-Abre la publicación más reciente en **Releases** y busca el instalador de tu sistema en **Assets**. Athene Link está en beta. Cada publicación incluye sus novedades y los límites conocidos. [Ver descargas y notas de versión](https://github.com/Athene-Insight/athene-link-releases/releases)
+La versión **0.1.0-beta.3** incluye la corrección del portapapeles para pegar en Ubuntu X11 imágenes copiadas desde Windows. En **Assets** encontrarás el instalador para tu sistema. [Descargar beta.3 y leer las notas](https://github.com/Athene-Insight/athene-link-releases/releases/tag/v0.1.0-beta.3)
 
 | Sistema | Descarga e instalación |
 | --- | --- |
