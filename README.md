@@ -30,7 +30,7 @@
 
 ## Descarga e instala
 
-La versión **0.1.0-beta.3** incluye la corrección del portapapeles para pegar en Ubuntu X11 imágenes copiadas desde Windows. En **Assets** encontrarás el instalador para tu sistema. [Descargar beta.3 y leer las notas](https://github.com/Athene-Insight/athene-link-releases/releases/tag/v0.1.0-beta.3)
+La versión **0.1.0-beta.4** incorpora esquinas rectas y permite activar paneles translúcidos en **Ajustes → Apariencia**. En **Assets** encontrarás el instalador para tu sistema. [Descargar beta.4 y leer las notas](https://github.com/Athene-Insight/athene-link-releases/releases/tag/v0.1.0-beta.4)
 
 | Sistema | Descarga e instalación |
 | --- | --- |
@@ -61,7 +61,7 @@ Los equipos se conectan directamente y el tráfico va cifrado. La vinculación s
 
 | Opción | Qué puedes configurar |
 | --- | --- |
-| **Apariencia y accesibilidad** | Tema claro u oscuro, fondos inspirados en paisajes chilenos, color de acento, tamaño del texto, vista compacta y reducción de movimiento. |
+| **Apariencia y accesibilidad** | Tema claro u oscuro, paneles translúcidos, fondos inspirados en paisajes chilenos, color de acento, tamaño del texto, vista compacta y reducción de movimiento. |
 | **Efectos de borde** | Diez animaciones, entre ellas Aurora, Portal y Destellos, con ocho paletas. Puedes ver el efecto junto al cursor o a lo largo del borde. |
 | **Equipos y perfiles** | Guarda los equipos y el mapa de pantallas para Casa u Oficina. Busca, ordena y marca favoritos en la lista de equipos vinculados. |
 | **Inicio y bandeja** | Conecta automáticamente los equipos guardados. En Windows puedes dejar Athene Link junto al reloj al cerrar la ventana. |
