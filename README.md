@@ -30,14 +30,21 @@
 
 ## Descarga e instala
 
-La versión **0.1.0-beta.4** incorpora esquinas rectas y permite activar paneles translúcidos en **Ajustes → Apariencia**. En **Assets** encontrarás el instalador para tu sistema. [Descargar beta.4 y leer las notas](https://github.com/Athene-Insight/athene-link-releases/releases/tag/v0.1.0-beta.4)
+La versión **1.0.0** es la primera estable. En **Assets** encontrarás el instalador para tu sistema. [Descargar 1.0.0 y leer las notas](https://github.com/Athene-Insight/athene-link-releases/releases/tag/v1.0.0)
 
 | Sistema | Descarga e instalación |
 | --- | --- |
-| **Windows 11 x64** | Descarga el archivo que termina en `-windows-x64-setup.exe` y abre el asistente. El instalador todavía carece de firma de editor. |
+| **Windows 11 x64** | Descarga el archivo que termina en `-windows-x64-setup.exe` y ábrelo. El instalador todavía carece de firma de editor. |
 | **Ubuntu 24.04 amd64** | Descarga el archivo que termina en `_amd64.deb` y ábrelo con el gestor de aplicaciones. Para compartir el teclado y mouse, inicia sesión en **Ubuntu en Xorg**. |
 
 Cada publicación incluye `SHA256SUMS.txt` para quienes quieran comprobar la integridad de los instaladores.
+
+### Si tienes una beta instalada
+
+- Antes de actualizar, desactiva en la beta el inicio al abrir sesión y elige **Salir**.
+- **Windows:** la 1.0.0 se instala aparte. Instálala, comprueba que tus equipos aparecen y **desinstala la beta** desde Configuración → Aplicaciones. No las dejes abiertas a la vez.
+- **Ubuntu:** el paquete nuevo reemplaza a la beta.
+- La 1.0.0 importa la identidad y los equipos vinculados de la beta. Instálala en todos tus computadores.
 
 ## Primeros pasos
 
@@ -78,17 +85,15 @@ Los equipos se conectan directamente y el tráfico va cifrado. La vinculación s
 | :---: | :---: |
 | <a href="assets/equipos-cercanos.png"><img src="assets/equipos-cercanos.png" width="440" alt="Athene Link encuentra un principal en la red y ofrece usar su teclado"></a> | <a href="assets/equipos-vinculados.png"><img src="assets/equipos-vinculados.png" width="440" alt="Lista de equipos vinculados con filtros y favoritos en Ajustes"></a> |
 
-*Las capturas son de la beta y muestran equipos de ejemplo. Pulsa cualquiera para verla a tamaño completo.*
+*Las capturas son de la versión 1.0.0 y muestran equipos de ejemplo. Pulsa cualquiera para verla a tamaño completo.*
 
 ## Actualizar Athene Link
 
-Abre **Ajustes → Actualizaciones**, habilita la opción para incluir versiones de prueba y pulsa **Buscar actualizaciones**. La aplicación verifica la descarga antes de pedirte que abras el instalador.
-
-Si tu instalación anterior todavía no recibe la beta, descarga el instalador desde **Releases** y ejecútalo sobre tu instalación. Se conservan tus equipos vinculados, el mapa y las preferencias. [Ver todas las publicaciones](https://github.com/Athene-Insight/athene-link-releases/releases)
+Abre **Ajustes → Actualizaciones** y pulsa **Buscar actualizaciones**. La aplicación verifica la descarga antes de abrir el instalador. Se conservan tus equipos vinculados, el mapa y las preferencias. [Ver todas las publicaciones](https://github.com/Athene-Insight/athene-link-releases/releases)
 
 ## Ayuda y comentarios
 
-Windows y Ubuntu X11 pueden actuar como equipo principal o compañero. El receptor en Hyprland y Bluetooth entre computadores siguen en pruebas. El modo principal en Wayland y macOS están en desarrollo.
+Windows y Ubuntu X11 pueden actuar como equipo principal o compañero. Bluetooth entre computadores y el cliente para Android siguen en pruebas. Todavía no se puede compartir teclado y mouse en Wayland ni en macOS.
 
 Si encuentras un problema, indica la versión de Athene Link, el sistema operativo y los pasos para reproducirlo. En Ubuntu, incluye el tipo de sesión gráfica. Si adjuntas una captura, oculta los datos personales y los códigos de vinculación. [Reportar un problema](https://github.com/Athene-Insight/athene-link-releases/issues/new)
 
