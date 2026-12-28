@@ -30,7 +30,7 @@
 
 ## Descarga e instala
 
-La versión **1.0.0** es la primera estable. En **Assets** encontrarás el instalador para tu sistema. [Descargar 1.0.0 y leer las notas](https://github.com/Athene-Insight/athene-link-releases/releases/tag/v1.0.0)
+La versión estable actual es la **1.0.1**. En **Assets** encontrarás el instalador para tu sistema. [Descargar 1.0.1 y leer las notas](https://github.com/Athene-Insight/athene-link-releases/releases/tag/v1.0.1)
 
 | Sistema | Descarga e instalación |
 | --- | --- |
@@ -41,10 +41,10 @@ Cada publicación incluye `SHA256SUMS.txt` para quienes quieran comprobar la int
 
 ### Si tienes una beta instalada
 
-- Antes de actualizar, desactiva en la beta el inicio al abrir sesión y elige **Salir**.
-- **Windows:** la 1.0.0 se instala aparte. Instálala, comprueba que tus equipos aparecen y **desinstala la beta** desde Configuración → Aplicaciones. No las dejes abiertas a la vez.
-- **Ubuntu:** el paquete nuevo reemplaza a la beta.
-- La 1.0.0 importa la identidad y los equipos vinculados de la beta. Instálala en todos tus computadores.
+- Antes de actualizar, elige **Salir** en la beta.
+- **Windows:** la 1.0.1 se instala aparte. Antes, desactiva en la beta el inicio al abrir sesión. Instálala, comprueba que tus equipos aparecen y **desinstala la beta** desde Configuración → Aplicaciones. No las dejes abiertas a la vez.
+- **Ubuntu:** el paquete nuevo reemplaza a la beta y conserva el inicio al abrir sesión si lo tenías activado. Abre Athene Link una vez después de actualizar.
+- La 1.0.1 importa la identidad y los equipos vinculados de la beta. Instálala en todos tus computadores.
 
 ## Primeros pasos
 
